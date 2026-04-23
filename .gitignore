@@ -1,0 +1,17 @@
+# Compiled class files
+*.class
+
+# MySQL connector jar (download separately)
+*.jar
+
+# Windows batch output
+*.bat~
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
