@@ -1,8 +1,8 @@
 # Compiled class files
 *.class
 
-# MySQL connector jar (download separately)
-*.jar
+# Allow mysql connector jar
+!mysql-connector-j-9.6.0.jar
 
 # Windows batch output
 *.bat~
